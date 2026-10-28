@@ -22,7 +22,7 @@ int main() {
 		if (userAnswer == actualAnswer)
 			cout << "Congratulation\n";
 		else
-			cout << "The correct answer is " << actualAnswer;
+			cout << "The correct answer is " << actualAnswer << endl;
 
 		cout << "Do you want to continue? (Y/N) : ";
 		cin >> choice;
